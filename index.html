@@ -1,0 +1,108 @@
+<!-- ===== HEADER NAVIGATION ===== -->
+<header class="top-header">
+  <div class="nav-container">
+    <div class="logo">Honda Beat</div>
+
+    <nav class="nav-links">
+      <a href="#features">Fitur</a>
+      <a href="#specs">Spesifikasi</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#order" class="nav-order">Pesan</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuBtn">☰</button>
+  </div>
+</header>
+
+<!-- (Tambahkan script sederhana ini di akhir body) -->
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.querySelector(".nav-links");
+
+  menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+  });
+</script>
+
+<!DOCTYPE html>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Promo Honda Beat</title>
+<link rel="stylesheet" href="nanda.css" />
+</head>
+<body>
+<header class="hero">
+<div class="hero-content">
+<h1>Honda Beat — Ringan, Irit, Gaya</h1>
+<p>Motor skuter populer untuk keseharianmu. Desain compact, fitur modern, dan konsumsi bahan bakar hemat.</p>
+<div class="buttons">
+<a href="#order" class="btn-primary">Pesan Sekarang</a>
+<a href="#specs" class="btn-secondary">Lihat Spesifikasi</a>
+</div>
+</div>
+<div class="hero-img"></div>
+</header>
+
+
+<section id="features" class="section">
+<h2>Kenapa Memilih Beat?</h2>
+<div class="features-grid">
+<div class="feature-box">
+<h3>Irit Bahan Bakar</h3>
+<p>Teknologi mesin terbaru untuk efisiensi bahan bakar yang lebih baik.</p>
+</div>
+<div class="feature-box">
+<h3>Nyaman & Praktis</h3>
+<p>Suspensi empuk, jok ergonomis, dan bagasi luas.</p>
+</div>
+<div class="feature-box">
+<h3>Desain City-Ready</h3>
+<p>Bodi compact dan ringan, mudah bermanuver di kota.</p>
+</div>
+</div>
+</section>
+
+
+<section id="specs" class="section specs">
+<h2>Spesifikasi Singkat</h2>
+<table>
+<tr><td>Tipe Mesin</td><td>SOHC, 1-silinder</td></tr>
+<tr><td>Kapasitas Silinder</td><td>110 - 125 cc</td></tr>
+<tr><td>Daya Maksimum</td><td>~8 - 9 HP</td></tr>
+<tr><td>Konsumsi BBM</td><td>Hingga 50+ km/l</td></tr>
+<tr><td>Transmisi</td><td>CVT (Otomatis)</td></tr>
+</table>
+</section>
+
+
+<section id="gallery" class="section">
+<h2>Galeri</h2>
+<div class="gallery-grid">
+<div class="img-box"><img src="Spare-part-motor-honda-Beat-Sporty merah.webp" class="poto"></div>
+<div class="img-box"><img src="Daftar-Harga-Motor-Honda-Jakarta-1 pink.webp" class="poto"></div>
+<div class="img-box"><img src="Jual-Honda-Beat-Sporty hitam.webp" class="poto"></div>
+<div class="img-box"><img src="Harga-Motor-Honda-Beat-Sporty biru.webp" class="poto"></div>
+</div>
+</section>
+
+
+<section id="order" class="section order">
+<h2>Pesan Motor Beat</h2>
+<form class="order-form">
+<input type="text" placeholder="Ananda Aditya" />
+<input type="text" placeholder="085640453046" />
+<select>
+<option>Pilih Varian</option>
+<option>Beat Sporty - 110cc</option>
+<option>Beat Deluxe - 125cc</option>
+</select>
+<button class="btn-primary">Kirim</button>
+</form>
+</section>
+
+
+<footer class="footer">
+<p>Nama:Ananda Aditya No:02  XI TKJ 1</p>
+</footer>
+</body>
+</html>

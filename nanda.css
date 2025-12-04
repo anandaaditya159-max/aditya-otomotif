@@ -1,0 +1,154 @@
+
+/* ===== TOP HEADER ===== */
+.top-header {
+  background: #ffffff;
+  padding: 10px 0;
+  border-bottom: 2px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e60012; /* warna merah Honda */
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #e60012;
+}
+
+.nav-order {
+  padding: 6px 12px;
+  background: #e60012;
+  color: white !important;
+  border-radius: 5px;
+}
+
+.nav-order:hover {
+  background: #b3000e;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 26px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    right: 0;
+    top: 60px;
+    background: white;
+    flex-direction: column;
+    width: 180px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    display: none;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f7f7f7;
+color: #333;
+}
+
+
+.hero {
+display: grid;
+grid-template-columns: 1fr 1fr;
+padding: 40px;
+background: white;
+}
+.hero-content h1 {
+font-size: 42px;
+font-weight: bold;
+}
+.btn-primary {
+background: #ff0000;
+color: rgb(255, 255, 255);
+padding: 10px 20px;
+border-radius: 8px;
+text-decoration: none;
+}
+.btn-secondary {
+border: 1px solid #000000;
+padding: 10px 20px;
+border-radius: 8px;
+text-decoration: none;
+}
+.section {
+padding: 50px;
+}
+.features-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+.feature-box {
+background: rgb(255, 2, 2);
+padding: 20px;
+border-radius: 10px;
+}
+.specs table td {
+padding: 10px;
+border-bottom: 1px solid #ddd;
+}
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 10px;
+}
+.img-box {
+background: #ddd;
+height: 150px;
+border-radius: 10px;
+}
+.order-form {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 10px;
+}
+.footer {
+padding: 20px;
+text-align: center;
+background: #e01717;
+border-top: 1px solid s#ff0000;
+}
+.poto{
+    width: 90%;
+}
